@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog], and this project adheres to [Semantic
 ### Added
 
 - The CLI now expands user-defined aliases from the `.cargo/config.toml`
+- `bevy run --hotpatch` runs a native app through `dx serve --hot-patch` with the `bevy/hotpatching` feature enabled, so edited systems take effect without a restart
 
 ### Changed
 

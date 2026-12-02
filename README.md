@@ -1,5 +1,10 @@
 # Bevy CLI (Alpha)
 
+> [!NOTE]
+> This is a fork of [TheBevyFlock/bevy_cli](https://github.com/TheBevyFlock/bevy_cli) that adds `bevy run --hotpatch`.
+> It runs a native app through `dx serve --hot-patch` with the `bevy/hotpatching` feature enabled, and sets `BEVY_ASSET_ROOT` to the package directory unless it is already set.
+> It needs the Dioxus CLI (`dx`) on `PATH` and `bevy` as a direct dependency of the package.
+
 A prototype [Bevy] CLI tool intended to streamline common tasks when working on projects. Please see the [initial scope document] and [original issue] for history and motivation.
 
 - [**Documentation**](https://thebevyflock.github.io/bevy_cli/)

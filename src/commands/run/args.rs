@@ -26,6 +26,12 @@ pub struct RunArgs {
     #[arg(long = "yes", default_value_t = false)]
     pub confirm_prompts: bool,
 
+    /// Hotpatch edited systems into the running app, through `dx serve --hot-patch`.
+    ///
+    /// Enables the `bevy/hotpatching` feature and needs the Dioxus CLI (`dx`). Native only.
+    #[arg(long, default_value_t = false)]
+    pub hotpatch: bool,
+
     /// Commands to forward to `cargo run`.
     #[clap(flatten)]
     pub cargo_args: CargoRunArgs,

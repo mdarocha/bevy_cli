@@ -8,6 +8,7 @@ use crate::web::run::run_web;
 use crate::{commands::get_package, config::CliConfig, external_cli::cargo};
 
 mod args;
+mod hotpatch;
 
 /// Tries to run the project with the given [`RunArgs`].
 ///
@@ -61,6 +62,10 @@ pub fn run(args: &mut RunArgs) -> anyhow::Result<()> {
             .feature_args
             .features
             .extend(required_features);
+    }
+
+    if args.hotpatch {
+        return hotpatch::run(args, package, &metadata);
     }
 
     #[cfg(feature = "web")]
